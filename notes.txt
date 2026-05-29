@@ -1,3 +1,11 @@
 welcome to github !!!
 
 welcome to github
+
+in this course we will cover
+1) python
+2) ML
+3) DL
+4) NLP
+5) Gen AI
+6) Agentic AI
