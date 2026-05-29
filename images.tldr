@@ -1,0 +1,1282 @@
+{
+	"tldrawFileFormatVersion": 1,
+	"schema": {
+		"schemaVersion": 2,
+		"sequences": {
+			"com.tldraw.store": 5,
+			"com.tldraw.asset": 1,
+			"com.tldraw.camera": 1,
+			"com.tldraw.document": 2,
+			"com.tldraw.instance": 26,
+			"com.tldraw.instance_page_state": 5,
+			"com.tldraw.page": 1,
+			"com.tldraw.instance_presence": 6,
+			"com.tldraw.pointer": 1,
+			"com.tldraw.shape": 4,
+			"com.tldraw.user": 1,
+			"com.tldraw.asset.image": 6,
+			"com.tldraw.asset.video": 5,
+			"com.tldraw.asset.bookmark": 2,
+			"com.tldraw.shape.group": 0,
+			"com.tldraw.shape.text": 4,
+			"com.tldraw.shape.bookmark": 2,
+			"com.tldraw.shape.draw": 4,
+			"com.tldraw.shape.geo": 11,
+			"com.tldraw.shape.note": 12,
+			"com.tldraw.shape.line": 5,
+			"com.tldraw.shape.frame": 1,
+			"com.tldraw.shape.arrow": 8,
+			"com.tldraw.shape.highlight": 3,
+			"com.tldraw.shape.embed": 4,
+			"com.tldraw.shape.image": 5,
+			"com.tldraw.shape.video": 4,
+			"com.tldraw.binding.arrow": 1
+		}
+	},
+	"records": [
+		{
+			"x": 0,
+			"y": 0,
+			"lastActivityTimestamp": 0,
+			"meta": {},
+			"id": "pointer:pointer",
+			"typeName": "pointer"
+		},
+		{
+			"x": 1243.0234375,
+			"y": 915.390625,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:gjv3OapBkxQQ27ovEYQyS",
+			"type": "geo",
+			"props": {
+				"w": 154.765625,
+				"h": 146.0390625,
+				"geo": "ellipse",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "aArUSOsl",
+			"typeName": "shape"
+		},
+		{
+			"x": 1539.3046875,
+			"y": 860.9765625,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:6trDPSPSs03txHheqylA9",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": -114.70703125,
+					"y": 67.40625
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a6yxhbHgA",
+			"typeName": "shape"
+		},
+		{
+			"x": 1466.5078125,
+			"y": 939.94921875,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:LEW7ohxs1LJOMBVkiplky",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 46.9140625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pull"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "aEOx6vkV",
+			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "binding:_7fz09slWoAA4nzJjKM4p",
+			"type": "arrow",
+			"fromId": "shape:6trDPSPSs03txHheqylA9",
+			"toId": "shape:SN4xnsEDCQYQfLs6dPVLb",
+			"props": {
+				"isPrecise": true,
+				"isExact": false,
+				"normalizedAnchor": {
+					"x": 0.8495592711174355,
+					"y": 0.3426569793118976
+				},
+				"snap": "none",
+				"terminal": "end"
+			},
+			"typeName": "binding"
+		},
+		{
+			"x": 1095.3509336775332,
+			"y": -4595.542393693327,
+			"z": 0.13773839716191388,
+			"meta": {},
+			"id": "camera:page:page",
+			"typeName": "camera"
+		},
+		{
+			"x": 263.859375,
+			"y": 292.90625,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:2ogrgnBMaIWsM1nd16dZ2",
+			"type": "draw",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAAAAAAA/rrkAAAAAD8JmqgAAvcR7tAAAwMUUvAAAFMdDwAAAuMfmwQAApsdSwwAAeMaPwwAAfcUawwAAD8UUwwAAwMRmwwAAQ8QuwwAAe8PXwgAAbMOKwwAAqcIPxAAATcGkwwAATcBmwwAA9r7NwgAAAL7xwQAArr2pwQAArr1hwQAAXL0UwgAAFLwzwwAAPbq4wwAAPbbSwgAAAAAawwAACi/cwQAAXDMKuQAAKTBmNgAAHyHNNAAAKTAKMwAAKTAUtgAAAADsvwAAAABXwwAAAABUxQAAAACzxQAAHyWpxQAACjxSxgAAe0AfxgAAbEDmxAAAwz7NwgAAXDw9wAAAHznsuwAAuDY9uAAA9jThuAAAKTgUvQAAez1DwQAA0kA4wwAAD0FSwgAAKUDDwAAArj24vQAAADpIuQAA7Dm4uAAAOEBcvgAA5kNIwgAAQETNwgAA8UK9wQAA3EBcwAAA1zykvAAASD9IvwAAFEQXxAAAOERsxAAAvUEKwgAAjz/svgAAcTsAugAAZjpmsgAAUj2atQAAZjpcswAAAABxMQAAmjWuLwAA9j2uswAAcUIUvwAA7ESAwgAAnEUPwwAAJEVDwgAANkSPwAAAdkI9vgAAM0AAvAAAjzxItQAACjkfpQAAridcswAAPbgptAAAmr/XuQAA7MBIuwAAH8OauwAAn8WPvQAAksQpvAAAlMC4tgAAFLxmqgAAH60AAAAAXDcAAAAAKT4AAAAAKUIAAAAAJkQAAAAAT0QAAAAAM0NmKgAAbEE9NgAApD4AOAAAmjuaNQAA4Tj2NAAArjcpMAAAKTQKLwAAHynNMAAAHyWuMwAAHyX2NAAAAAAANAAAAAC4MgAAAAD2NAAAAACuNwAAAABmOAAAAABcOQAAAAB7PQAAPbZXQQAA17tIQwAASL3NQwAAPb3SQwAAFLzcQgAAKboKQQAAM7ekPgAAzbCFOwAAKbDhOAAAKbDDNQAA"
+					}
+				],
+				"color": "black",
+				"fill": "none",
+				"dash": "draw",
+				"size": "m",
+				"isComplete": true,
+				"isClosed": false,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a2EsE29V",
+			"typeName": "shape"
+		},
+		{
+			"x": 1569.6171875,
+			"y": 823.08984375,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Q4CFMVPh-3kG9cs9--Ffz",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 45.859375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "dev"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "aCeamcHV",
+			"typeName": "shape"
+		},
+		{
+			"x": 292.21484375,
+			"y": 343.7734375,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Ohh7tP7KF6lCmOkzadgBP",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 564.7421875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "website : "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://git-scm.com/install/windows",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://git-scm.com/install/windows"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git --version"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a3PCzw1G",
+			"typeName": "shape"
+		},
+		{
+			"editingShapeId": null,
+			"croppingShapeId": null,
+			"selectedShapeIds": [
+				"shape:YuSYSZ7W5vm2PNUm58f3I"
+			],
+			"hoveredShapeId": null,
+			"erasingShapeIds": [],
+			"hintingShapeIds": [],
+			"focusedGroupId": null,
+			"meta": {},
+			"id": "instance_page_state:page:page",
+			"pageId": "page:page",
+			"typeName": "instance_page_state"
+		},
+		{
+			"x": 1232.3828125,
+			"y": 744.9921875,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:c3j1MA0hus1dsRBCpCP7R",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 190.625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Remote Repo / "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Cloud Repo"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a8mQpKgV",
+			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "binding:mzfNUfHd-JG848GrM7_gq",
+			"type": "arrow",
+			"fromId": "shape:N91TR-62xhx8EqlPxZ7fM",
+			"toId": "shape:SN4xnsEDCQYQfLs6dPVLb",
+			"props": {
+				"isPrecise": false,
+				"isExact": false,
+				"normalizedAnchor": {
+					"x": 0.5,
+					"y": 0.5
+				},
+				"snap": "center",
+				"terminal": "start"
+			},
+			"typeName": "binding"
+		},
+		{
+			"meta": {},
+			"id": "binding:R725CnWBcdIDO4UGbTkmf",
+			"type": "arrow",
+			"fromId": "shape:BO6a_dt_pAummM2W4iACr",
+			"toId": "shape:1prVdgKtEOXcQbfldMV8Z",
+			"props": {
+				"isPrecise": false,
+				"isExact": false,
+				"normalizedAnchor": {
+					"x": 0.5,
+					"y": 0.5
+				},
+				"snap": "center",
+				"terminal": "start"
+			},
+			"typeName": "binding"
+		},
+		{
+			"editingShapeId": "shape:_A16QXYKDNMeIOFhXQmw9",
+			"croppingShapeId": null,
+			"selectedShapeIds": [
+				"shape:_A16QXYKDNMeIOFhXQmw9"
+			],
+			"hoveredShapeId": "shape:_A16QXYKDNMeIOFhXQmw9",
+			"erasingShapeIds": [],
+			"hintingShapeIds": [],
+			"focusedGroupId": null,
+			"meta": {},
+			"id": "instance_page_state:page:ekFdwwsXhgU5vm_Dte_lJ",
+			"pageId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"typeName": "instance_page_state"
+		},
+		{
+			"x": 1135.6171875,
+			"y": 1064.0859375,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:BO6a_dt_pAummM2W4iACr",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 86.95703125,
+					"y": -44.015625
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a6zufqY2V",
+			"typeName": "shape"
+		},
+		{
+			"x": -203,
+			"y": -677,
+			"z": 1,
+			"meta": {},
+			"id": "camera:page:ekFdwwsXhgU5vm_Dte_lJ",
+			"typeName": "camera"
+		},
+		{
+			"x": 259.7734375,
+			"y": 801.78515625,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:_A16QXYKDNMeIOFhXQmw9",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 932.375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git init"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git config --global "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "http://user.name",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "user.name"
+								},
+								{
+									"type": "text",
+									"text": " \"Samba\""
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git config --global "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "http://user.email",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "user.email"
+								},
+								{
+									"type": "text",
+									"text": " \"samba.pendela@gmail.com\""
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git add . (adding files to local repo)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git commit -m \"task completed\""
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git remote add origin "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://github.com/toolsknowledge/itask-gen-ai.git",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://github.com/toolsknowledge/itask-gen-ai.git"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git push -u origin master/main"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git branch itask-gen-ai"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git checkout itask-gen-ai"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> git push -u origin itask-gen-ai"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a9Z0nDcV",
+			"typeName": "shape"
+		},
+		{
+			"x": 1222.984375,
+			"y": 790.921875,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:SN4xnsEDCQYQfLs6dPVLb",
+			"type": "geo",
+			"props": {
+				"w": 197.6484375,
+				"h": 451.08203125,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a6yuCyGV",
+			"typeName": "shape"
+		},
+		{
+			"x": 295.6171875,
+			"y": 102.59375,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:w2MIoXykGRw-LVsGSFpM0",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 562.3125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Repository"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Code Collabration Tool"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Github / GitLab / BitBucket / SVN / CVS / ........."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\"Git\" "
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a1HAp8LV",
+			"typeName": "shape"
+		},
+		{
+			"x": 1435.203125,
+			"y": 843.11328125,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:XiUISh2krYxmGe0iqm7Tp",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 97.1953125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "connect"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "aDhSCUAl",
+			"typeName": "shape"
+		},
+		{
+			"x": 1539.2265625,
+			"y": 810.4765625,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:bGA3z37CIiDCuMvKriNqS",
+			"type": "geo",
+			"props": {
+				"w": 103.81640625,
+				"h": 87.0859375,
+				"geo": "ellipse",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "aBfY1hUl",
+			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "page:page",
+			"name": "Page 1",
+			"index": "a1",
+			"typeName": "page"
+		},
+		{
+			"gridSize": 10,
+			"name": "",
+			"meta": {},
+			"id": "document:document",
+			"typeName": "document"
+		},
+		{
+			"followingUserId": null,
+			"opacityForNextShape": 1,
+			"stylesForNextShape": {
+				"tldraw:geo": "ellipse"
+			},
+			"brush": null,
+			"scribbles": [],
+			"cursor": {
+				"type": "default",
+				"rotation": 0
+			},
+			"isFocusMode": false,
+			"exportBackground": true,
+			"isDebugMode": false,
+			"isToolLocked": false,
+			"screenBounds": {
+				"x": 0,
+				"y": 0,
+				"w": 1422,
+				"h": 809
+			},
+			"insets": [
+				false,
+				false,
+				true,
+				false
+			],
+			"zoomBrush": null,
+			"isGridMode": false,
+			"isPenMode": false,
+			"chatMessage": "",
+			"isChatting": false,
+			"highlightedUserIds": [],
+			"isFocused": true,
+			"devicePixelRatio": 2,
+			"isCoarsePointer": false,
+			"isHoveringCanvas": true,
+			"openMenus": [],
+			"isChangingStyle": false,
+			"isReadonly": false,
+			"meta": {},
+			"duplicateProps": null,
+			"cameraState": "idle",
+			"id": "instance:instance",
+			"currentPageId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"typeName": "instance"
+		},
+		{
+			"name": "",
+			"color": "#E34BA9",
+			"imageUrl": "",
+			"meta": {},
+			"id": "user:ydKNj-yXbtJMOEHcjK3r_",
+			"typeName": "user"
+		},
+		{
+			"x": 278.765625,
+			"y": 742.66796875,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:N1YfWW6nIKsrvyjEcupB_",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 134.2734375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Local Repo"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a7co6InV",
+			"typeName": "shape"
+		},
+		{
+			"x": 1107.874573900192,
+			"y": 5263.157579210577,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:YuSYSZ7W5vm2PNUm58f3I",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 33.2109375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Re"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a1tV7XyV",
+			"typeName": "shape"
+		},
+		{
+			"x": 237.9140625,
+			"y": 796.3359375,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:1prVdgKtEOXcQbfldMV8Z",
+			"type": "geo",
+			"props": {
+				"w": 934.89453125,
+				"h": 445.39453125,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a5EWPnlV",
+			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"name": "Page 2",
+			"index": "a2rEwJnV",
+			"typeName": "page"
+		},
+		{
+			"x": 1398.484375,
+			"y": 981.21875,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:N91TR-62xhx8EqlPxZ7fM",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 153.47265625,
+					"y": -97.71484375
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a6yvzxmAtl",
+			"typeName": "shape"
+		},
+		{
+			"x": 240.38671875,
+			"y": 429.125,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:ofbIjwfk_iDTaRjR3ffGn",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 800.0390625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "create github account"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://github.com/",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://github.com/"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "create repo : "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://github.com/toolsknowledge/itask-gen-ai.git",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://github.com/toolsknowledge/itask-gen-ai.git"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:ekFdwwsXhgU5vm_Dte_lJ",
+			"index": "a4IGnw4V",
+			"typeName": "shape"
+		}
+	]
+}
